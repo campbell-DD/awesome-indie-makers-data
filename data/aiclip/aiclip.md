@@ -9,4 +9,3 @@ Free. No signup, no watermark, and zero file uploads.
 ## Links
 
 - Website: <https://clippingaifree.com/>
-- Interactive demo: <https://clippingaifree.com/?demo=studio-15s>

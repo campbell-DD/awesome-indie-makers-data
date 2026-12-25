@@ -3,10 +3,8 @@ description: "Free browser-local long-video clipper (MP4/WebM/MOV to 9:16/1:1/16
 source_url: "https://clippingaifree.com/"
 category: "Design & Media"
 tags:
-  - "free"
-  - "browser-local"
-  - "video-editing"
-  - "no-signup"
+  - "web-app"
+  - "privacy"
 icon_url: "https://img.clippingaifree.com/s_2h256o480t4m5m/favicon.82c367c699.ico"
-markdown: "## Overview\n\naiclip is a free browser-local long-video clipper that turns local MP4, WebM, and MOV files into 9:16, 1:1, or 16:9 clips. It detects highlights with Web Audio API RMS loudness/pause peaks and optional Canvas scene-cut detection (no cloud speech-to-text and no YouTube/Twitch downloading). In-browser decoding supports up to 80 MB / 10 min with direct exports up to 60s (720x1280, 6 Mbps); longer files produce copy-ready desktop FFmpeg commands (1080x1920 H.264/AAC CRF 20).\n\n## Pricing\n\nFree. No signup, no watermark, and zero file uploads.\n\n## Links\n\n- Website: <https://clippingaifree.com/>\n- Interactive demo: <https://clippingaifree.com/?demo=studio-15s>\n"
+markdown: "## Overview\n\naiclip is a free browser-local long-video clipper that turns local MP4, WebM, and MOV files into 9:16, 1:1, or 16:9 clips. It detects highlights with Web Audio API RMS loudness/pause peaks and optional Canvas scene-cut detection (no cloud speech-to-text and no YouTube/Twitch downloading). In-browser decoding supports up to 80 MB / 10 min with direct exports up to 60s (720x1280, 6 Mbps); longer files produce copy-ready desktop FFmpeg commands (1080x1920 H.264/AAC CRF 20).\n\n## Pricing\n\nFree. No signup, no watermark, and zero file uploads.\n\n## Links\n\n- Website: <https://clippingaifree.com/>\n"
 updated_at: "2026-12-25 00:42"
